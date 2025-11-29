@@ -1,0 +1,9 @@
+# Snakemake
+snakefile: Snakefile
+cores: 1
+printshellcmds: true
+reason: true
+
+# This tells Snakemake to load extra config from config.yaml
+configfiles:
+  - config/pipeline.yaml

@@ -1,0 +1,4 @@
+# Pipeline configuration
+# When true, only 20 articles will be processed (test mode).
+# When false, all articles will be processed.
+test: true
