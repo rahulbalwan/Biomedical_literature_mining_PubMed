@@ -32,3 +32,4 @@ raw/*
 clean/*
 !clean/.gitkeep
 
+.snakemake/
