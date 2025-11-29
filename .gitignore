@@ -1,0 +1,26 @@
+# R specific
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# RStudio project files
+*.Rproj
+
+# macOS system files
+.DS_Store
+
+# Python / Jupyter 
+__pycache__/
+.ipynb_checkpoints/
+
+# Environments 
+.env/
+.venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Data 
+data/
