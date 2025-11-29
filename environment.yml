@@ -1,0 +1,13 @@
+name: env_2759006
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - r-tidyverse
+  - r-xml2
+  - python=3.11
+  - r-tidytext
+  - r-base
+  - snakemake
+prefix: /Users/rahul/miniconda3/envs/env_2759006
