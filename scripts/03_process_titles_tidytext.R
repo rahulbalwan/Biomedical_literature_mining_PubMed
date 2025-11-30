@@ -13,17 +13,17 @@ articles <- read_tsv(file.path(clean_dir, "articles.tsv"), show_col_types = FALS
 cat("Read", nrow(articles), "articles from articles.tsv\n")
 
 title_tokens <- articles %>%
-  select(PMID, year, title) %>%
-  unnest_tokens(word, title)
+ select(PMID, year, title) %>%
+ unnest_tokens(word, title)
 
 data("stop_words")
 
 title_tokens <- title_tokens %>%
-  anti_join(stop_words, by = "word") %>%
-  filter(!str_detect(word, "\\d")) %>%
-  mutate(
-    word_stem = wordStem(word, language = "en")
-  )
+ anti_join(stop_words, by = "word") %>%
+ filter(!str_detect(word, "\\d")) %>%
+ mutate(
+   word_stem = wordStem(word, language = "en")
+ )
 
 output_path <- file.path(clean_dir, "title_tokens.tsv")
 write_tsv(title_tokens, output_path)
