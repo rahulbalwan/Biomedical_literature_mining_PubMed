@@ -8,6 +8,7 @@ dependencies:
   - r-xml2
   - python=3.11
   - r-tidytext
+  - r-snowllballC
   - r-base
   - snakemake
-prefix: /Users/rahul/miniconda3/envs/env_2759006
+
