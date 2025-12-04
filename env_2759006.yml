@@ -8,7 +8,7 @@ dependencies:
   - r-xml2
   - python=3.11
   - r-tidytext
-  - r-snowballC
+  - r-snowballc
   - r-base
   - snakemake
 
