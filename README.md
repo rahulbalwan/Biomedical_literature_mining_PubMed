@@ -19,4 +19,12 @@ on "technology addiction" using PubMed data.
 - Snakefile – Snakemake workflow 
 - environment.yml – cross-platform Conda environment file (creates `env_2759006`)
 - .gitignore – ensures raw/clean data and Snakemake internals are not tracked in git  
- 
+- run_snakemake.slurm - bash script to submit snakemake job to compute node (HPC, Bluepebble)
+
+
+ # Execution (Test Mode: Latest 20 articles)
+
+ - conda env create -f environment.yml 
+ - conda activate env_2759006
+ - snakemake --profile .
+
