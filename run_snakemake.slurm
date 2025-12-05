@@ -2,7 +2,7 @@
 
 #SBATCH --account=SSCM037184
 #SBATCH --job-name=ahds_snakemake
-#SBATCH --partition=teach_cpu
+#SBATCH --partition=compute
 #SBATCH --nodes=1
 #SBATCH --time=04:00:00
 #SBATCH --cpus-per-task=4
